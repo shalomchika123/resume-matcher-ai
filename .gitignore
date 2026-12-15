@@ -1,0 +1,10 @@
+# Virtual environment (everyone creates their own)
+.venv/
+
+# Python's automatic cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Real secrets must never be uploaded
+.env
